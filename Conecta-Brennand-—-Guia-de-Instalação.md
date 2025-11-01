@@ -195,20 +195,39 @@ Started ConectaBrenanndApiApplication in X seconds
 
 ---
 
-## ✅ 9. Finalizando
+## 💻 9. Configurando o Frontend Angular
+
+Agora chegou a parte do frontend! 🌐
+
+O projeto Conecta Brennand Web foi desenvolvido com Angular, e vamos ver como rodá-lo localmente.
+
+1- Instalar o Node.js:
+-- Caso ainda não tenha o Node.js instalado, siga o vídeo abaixo:
+-- 🎥 [Como instalar o Node.js no Windows](https://www.youtube.com/watch?v=65gksI59EIY&t=61s)
+-- Durante a instalação, utilize a versão recomendada do projeto: Versão: 20.13.0
+
+2- Instalar o Node.js:
+Com o Node instalado, precisamos baixar o CLI do Angular (Command Line Interface).
+-- No terminal, execute o comando: npm install -g @angular/cli@19.1.5
+Isso instalará a ferramenta globalmente no seu sistema, permitindo rodar e criar projetos Angular.
+---
+
+3- Instalar Dependências do Projeto:
+-- Agora, abra o terminal na pasta do frontend e instale todas as dependências necessárias: npm install
+Esse comando fará o download automático de todas as bibliotecas e módulos do Angular utilizados no projeto.
+
+4- Executar o Projeto:
+Tudo pronto! 🚀
+Agora, basta rodar o projeto com o comando: npm start.
+Quando a compilação terminar, o terminal exibirá um link, algo como: http://localhost:4200/
+Abra esse link no navegador e desfrute do nosso sistema Conecta Brennand em funcionamento!
+
+## ✅ 10. Finalizando
 
 Parabéns! 🙌  
 Você acabou de configurar e executar com sucesso o **Conecta Brennand**!  
 
 Agora é só explorar o sistema, testar os endpoints e aproveitar toda a funcionalidade do projeto.  
-
----
-
-## 💬 10. Dúvidas e Suporte
-
-Se surgir qualquer dúvida, problema ou sugestão, abra uma **issue** no repositório:
-
-👉 [Abrir nova issue](https://github.com/Matheus-Barkokebas/conecta-brennand/issues)
 
 ---
 
