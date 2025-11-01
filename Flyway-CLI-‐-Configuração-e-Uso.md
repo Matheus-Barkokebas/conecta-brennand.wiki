@@ -20,7 +20,7 @@ Use o Flyway CLI para versionar e gerenciar migrações de banco **sem depender 
 flyway.url=jdbc:postgresql://localhost:5432/conectaBrenannd
 flyway.user=postgres
 flyway.password=123456
-flyway.locations=filesystem:C:/Users/mathe/dev/projetos/conecta-brenannd/conectaBrenannd-api/src/main/resources/db/migration
+flyway.locations=filesystem: rota para o seu db/migration
 flyway.baselineOnMigrate=true
 ```
 
